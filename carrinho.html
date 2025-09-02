@@ -51,9 +51,22 @@
         <!-- INÍCIO DO CONTEÚDO -->
         <div data-role="main" class="ui-content">
             <section class="conteudo">
-                <h2>Bem-Vindo(a) à Loja Tech</h2>
-                <img src="imagens/Loja.jpeg" alt="Fachada da Loja">
-                <p>Aplicativo demonstrativo com produtos de tecnologia. Explore os produtos e experimente o carrinho.</p>
+                <table data-role="table" id="cart-table" class="ui-responsive ui-shadow tabela-centro">
+                    <thead>
+                        <tr>
+                            <th>Produto</th>
+                            <th>Qtd</th>
+                            <th>Preço</th>
+                            <th>ação</th>
+                        </tr>
+                    </thead>
+                </table>
+                <!--  -->
+                <h3 id="info-preco">Total:R$ <span id="cart-count">0,00</span></h3> 
+                <div>
+                    <a href="produtos.html" data-role="button" data-icon="back">Adicionar mais Produtos</a>
+                    <a href="#" data-role="button" data-icon="delete" onclick="esvaziarcarrinho([]);atualizarcarrinho([]); ">Esvaziar carrinho</a>
+                    <a href="recibo.html" data-role="button" data-icon="check" data-theme="b">finalizar compra</a>
             </section>
         </div>
         <!-- FIM DO CONTEÚDO -->

@@ -50,14 +50,23 @@
         
         <!-- INÍCIO DO CONTEÚDO -->
         <div data-role="main" class="ui-content">
-            <section class="conteudo">
-                <h2>Bem-Vindo(a) à Loja Tech</h2>
-                <img src="imagens/Loja.jpeg" alt="Fachada da Loja">
-                <p>Aplicativo demonstrativo com produtos de tecnologia. Explore os produtos e experimente o carrinho.</p>
-            </section>
+            <h2>Contato</h2>
+            <form action="contato" method="post">
+
+                <label for="cname">nome</label>
+                <input type="text" name="cname" id="cname" required>
+
+                <label for="cname">email</label>
+                <input type="email" name="cemail" id="cemail" required>
+
+                <label for="cmsg">mensagem</label>
+                <textarea name="cmsg" id="csmg" required></textarea>
+
+                <button type="submit" class="ui-btn ui-btn-b"></button>   
+
+            </form>
         </div>
         <!-- FIM DO CONTEÚDO -->
-
         <!-- INÍCIO DO RODAPÉ -->
         <div>
             <footer data-role="footer" data-position="fixed">
